@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweets Briellas — Custom Cakes & Sweets | Downey, CA</title>
+  <meta name="description" content="Custom celebration cakes and handcrafted sweets made to order in Downey, California.">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-header-wrap">
+    <header class="site-header container">
+      <nav class="menu top-nav" data-ts-menu="Menu" aria-label="Main navigation">
+        <a href="#top" rel="home" class="brand" aria-current="page">Sweets Briellas</a>
+        <a href="#offerings">Menu</a>
+        <a href="#contact" data-ts-keep class="nav-cta">Order Inquiry</a>
+      </nav>
+    </header>
+  </div>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-location">Downey, California · Custom Cakes & Sweets</p>
+        <h1 class="ts-title hero-title">Custom cakes & sweets crafted in Downey.</h1>
+        <p class="hero-lead">Made-to-order celebration cakes, custom dessert boxes, and party sweets handcrafted in Downey, CA for birthdays, showers, and family events.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">Request a Custom Order</a>
+          <a class="btn-ghost" href="#offerings">See Sweets</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Downey, CA</dt><dd>Local pickup in LA County</dd></div><div><dt>Custom Cakes</dt><dd>Birthdays, quinceaneras & showers</dd></div><div><dt>Made Fresh</dt><dd>Small-batch handcrafted sweets</dd></div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <div class="hero-main-photo">
+          <img src="assets/cake-after.jpg" width="1248" height="832" alt="Artisan cake slice plated in warm morning light" fetchpriority="high">
+        </div>
+        <div class="hero-sub-strip">
+          <img src="assets/cake-before.jpg" width="1248" height="832" alt="Whole handcrafted celebration cake on a ceramic stand">
+          <img src="assets/counter-spread.jpg" width="1248" height="832" alt="Small-batch sweets and baked treats arranged on linen">
+        </div>
+      </div>
+    </div>
+  </section>
+  <main id="main">
+    <section class="section section-light" id="offerings" aria-labelledby="offerings-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="ts-title section-title" id="offerings-title">Cakes & party sweets</h2>
+          <p class="section-sub">Select an option below to open a pre-filled inquiry email for your event date.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3 class="card-title">Custom Celebration Cakes</h3>
+            <p class="card-desc">Personalized cakes crafted for birthdays, family gatherings, and milestones in Downey.</p>
+            <ul class="check-list"><li>Custom themes, colors & flavors</li><li>Sized for intimate parties or larger events</li><li>Advance booking recommended</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Custom Celebration Cake">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Party Treat Boxes</h3>
+            <p class="card-desc">Handcrafted sweet boxes and coordinated party treats built for dessert tables.</p>
+            <ul class="check-list"><li>Matched to your event palette</li><li>Freshly made right before pickup</li><li>Easy grab-and-serve presentation</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Party Treat Box">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Shower & Event Packages</h3>
+            <p class="card-desc">Combined cake and sweet spreads tailored for bridal showers, baby showers, and graduations.</p>
+            <ul class="check-list"><li>Planned cleanly around guest count</li><li>One cohesive look for your table</li><li>Direct email coordination</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Event Dessert Package">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Holiday & Gift Bakes</h3>
+            <p class="card-desc">Seasonal small-batch sweets made for gifting across Downey and nearby LA County.</p>
+            <ul class="check-list"><li>Rotating seasonal flavors</li><li>Gift-ready packaging</li><li>Pre-order pickup in Downey</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Holiday / Gift Order">Select for quote</button>
+          </article></div>
+      </div>
+    </section>
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container booking-layout">
+        <div>
+          <h2 class="ts-title section-title" id="contact-title">Start your order inquiry</h2>
+          <p class="section-sub">Pick your treat type and add your event date and flavor ideas.</p>
+          <div class="builder-group">
+            <span class="builder-label">1. Choose option</span>
+            <div class="pill-row" role="group" aria-label="Choose option"><button type="button" class="opt-btn" data-choice="Custom Celebration Cake" aria-pressed="true">Custom Celebration Cake</button><button type="button" class="opt-btn" data-choice="Party Treat Box" aria-pressed="false">Party Treat Box</button><button type="button" class="opt-btn" data-choice="Event Dessert Package" aria-pressed="false">Event Dessert Package</button><button type="button" class="opt-btn" data-choice="Holiday / Gift Order" aria-pressed="false">Holiday / Gift Order</button></div>
+          </div>
+          <div class="builder-group">
+            <label class="builder-label" for="note-input">2. Event date, guest count & flavors (optional)</label>
+            <input id="note-input" class="text-input" type="text" placeholder="e.g. Saturday in Downey, 25 guests, strawberry cream" autocomplete="off">
+          </div>
+        </div>
+        <aside class="summary-card" aria-label="Ready message">
+          <h3 class="summary-heading">Ready to send</h3>
+          <p class="summary-preview" id="msg-preview"></p>
+          <div class="summary-actions">
+            <a id="email-link" class="btn-primary btn-full" href="mailto:sweetsbriellas@gmail.com">Email sweetsbriellas@gmail.com</a>
+          </div>
+          <p class="summary-note">Downey, CA · Email: <a href="mailto:sweetsbriellas@gmail.com">sweetsbriellas@gmail.com</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Sweets Briellas</strong> · Downey, California · Custom Cakes & Sweets</p>
+      <p><a href="mailto:sweetsbriellas@gmail.com">sweetsbriellas@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
